@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.icon{
+    @apply text-[#9b9b9b] w-16 flex justify-center hover:text-white text-2xl border-l border-cyan-800 p-4; 
+}
